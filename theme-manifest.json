@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "name": "남주의 첫날밤 · 02 월영 (月影)",
+  "summary": "《남주의 첫날밤을 가져버렸다》 드라마 버전 시리즈 02 월영(月影)입니다. 깊은 쪽빛 밤하늘과 거대한 은빛 만월, 흰 매화, 붉은 인연의 실(홍실)로 이어진 두 사람의 실루엣을 쪽빛·달빛 크림 말풍선과 결합했습니다.",
+  "tags": [
+    "남주의첫날밤",
+    "드라마",
+    "월영",
+    "만월",
+    "달빛",
+    "매화",
+    "홍실",
+    "실루엣",
+    "다크"
+  ],
+  "kthemePath": "ios/firstnight-wolyeong.ktheme",
+  "androidDir": "android",
+  "androidSplashPath": "android/app/src/main/theme/drawable-xxhdpi/theme_splash_image.png",
+  "previews": {
+    "icon": "previews/theme-icon.png",
+    "profile": "previews/default-profile.png",
+    "chat": "previews/chat-bg.jpg",
+    "passcode": "previews/passcode-bg.jpg",
+    "splash": "previews/splash-android.jpg"
+  },
+  "creditsPath": "CREDITS.md",
+  "visibility": "public"
+}
